@@ -300,7 +300,7 @@ class _MyAppState extends State<MyApp> {
                   top: 5,
                   bottom: 5,
                 ),
-                child: RaisedButton(
+                child: ElevatedButton(
                   child: Center(
                     child: Text(
                       buttonText,
